@@ -1,16 +1,24 @@
-## Hi there 👋
+ Nattapong 
 
-<!--
-**yoyo-docker/yoyo-docker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student interested in data management and data analytics.
 
-Here are some ideas to get you started:
+ 💻 Languages & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,cpp,kotlin,mysql,git,github,vscode](https://skillicons.dev/icons?i=python,cpp,kotlin,mysql,git,github,vscode)" /> \</p>
+
+ 🌱 Interests
+
+- Data Management
+- Data Analytics
+- Data Science
+- Data Visualization
+
+ 🚀 Projects
+
+- AI Assistant Web App
+- Data Quality Analyzer
+- Neural Network Experiments
+
+---
+
+\<p align="center">   \<i>Learning, organizing, and growing through every project.\</i> \</p>
