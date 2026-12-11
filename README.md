@@ -91,5 +91,5 @@ I'm a Computer Engineering student interested in data management and data analyt
 
 ---
 
-\<p align="center">   \<i>Learning, organizing, and growing through every project.\</i> \</p>
+<p align="center">   \<i>Learning, organizing, and growing through every project.\</i> \</p>
 >>>>>>> 01bc8db50165c5f23737e59c118645dcdfa69c15
