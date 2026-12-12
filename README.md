@@ -35,20 +35,24 @@ A minimal, responsive AI chat website built with Flask and Google's Gemini **Int
    python -m pip install -U -r requirements.txt
    ```
 
-5. Copy `.env.example` to `.env`, then put your Gemini API key in `.env`:
+5. Create a new file named .env in the root directory of the project.:
 
    ```env
    GEMINI_API_KEY=your_actual_api_key
    GEMINI_MODEL=gemini-3.8-flash
    ```
 
-6. Run the app:
+6.For more information about the Gemini API, refer to the official documentation:
+ [Gemini API - Get Started](https://aistudio.google.com/docs/get-started)
+
+
+7. Run the app:
 
    ```powershell
    python app.py
    ```
 
-7. Open <http://127.0.0.1:5000> in your browser.
+8. Open <http://127.0.0.1:5000> in your browser.
 
 ## API reference
 
