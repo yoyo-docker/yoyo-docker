@@ -41,9 +41,11 @@ A minimal, responsive AI chat website built with Flask and Google's Gemini **Int
    GEMINI_API_KEY=your_actual_api_key
    GEMINI_MODEL=gemini-3.8-flash
    ```
+6. Documentation
 
-6.For more information about the Gemini API, refer to the official documentation:
- [Gemini API - Get Started](https://aistudio.google.com/docs/get-started)
+For more information about the Gemini API, check out the official documentation:
+
+- [Gemini API – Get Started](https://aistudio.google.com/docs/get-started)
 
 
 7. Run the app:
